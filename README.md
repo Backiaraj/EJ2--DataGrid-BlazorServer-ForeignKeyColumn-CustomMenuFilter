@@ -47,10 +47,6 @@ dotnet run
 
 Open the URL displayed in the terminal after the application starts.
 
-## Project structure
-
-- `Pages/` — contains the Razor page that renders the Syncfusion DataGrid and custom foreign key menu filter implementation.
-
 ## Support and feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
